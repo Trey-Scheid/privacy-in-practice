@@ -21,6 +21,9 @@ export function Hero({
 
   return (
     <>
+      <br />
+      <br />
+
       <section
         ref={titleRef}
         className="h-screen snap-start flex flex-col justify-between p-6 md:p-12"
@@ -53,7 +56,7 @@ export function Hero({
                 rel="noopener noreferrer"
                 className="hover:text-accent transition-colors cursor-pointer decoration-dotted underline"
               >
-                Report
+                Research Paper
               </Link>
               {" | "}
               <Link
@@ -73,7 +76,7 @@ export function Hero({
               >
                 Github
               </Link>
-              {" | "}
+              {/* {" | "}
               <Link
                 href="https://endurable-gatsby-6d6.notion.site/Privacy-In-Practice-14556404e74780818747cbe76de2e04a"
                 target="_blank"
@@ -81,7 +84,7 @@ export function Hero({
                 className="hover:text-accent transition-colors cursor-pointer decoration-dotted underline"
               >
                 Notion
-              </Link>
+              </Link> */}
             </p>
           </div>
           <div>
